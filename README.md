@@ -1,2 +1,2 @@
 # projets-universitaires
-Projets divers que j'ai réalisé pendant ma licence
+Activité sur la manipulation des listes Python, avec représentation graphique du taux de décès du Covid-19 sur des données du gouvernement
